@@ -18,7 +18,7 @@ I spent 2 years as an Associate Software Engineer at EY GDS on the platform side
 | Infrastructure as Code | Terraform |
 | Containers | Docker, Kubernetes, Helm |
 | CI/CD | GitHub Actions, Jenkins |
-| Scripting | Python (boto3), Bash |
+| Scripting | Python , Bash |
 | Linux & Networking | Linux administration, TCP/IP, DNS, subnetting |
 | AI | Azure OpenAI, Semantic Kernel |
 
